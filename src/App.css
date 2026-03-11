@@ -1,0 +1,37 @@
+#root {
+  margin: 0 auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 400px);
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+}
+
+.card {
+  border: 2px solid #4fb441;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-header {
+  background: #4fb441;
+  color: white;
+  padding: 10px 15px;
+  font-weight: 600;
+}
+
+.card-content {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  min-height: 50px;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
